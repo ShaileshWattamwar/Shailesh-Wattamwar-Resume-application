@@ -308,22 +308,42 @@ public class EmailData {
                     "✉️ <a href='mailto:em.nikhilmali@gmail.com'>em.nikhilmali@gmail.com</a><br>" +
                     "📞 9158338899</p>";
 
-    public static String KRISHNA_EMAIL_SUBJECT = "Application of QA Engineer immediate joiner";
+    public static String KRISHNA_EMAIL_SUBJECT = "Application for QA Engineer | Serving notice Period |LWD 9April";
 
     public static final String KRISHNA_EMAIL_BODY =
-            "Hello ,\n" +
-                    "\n" +
-                    "My name is Krishna Indrale. I have 5.0 years of experience in the software testing domain and am seeking new opportunities. I understand that there is an opening for a QA Engineer at your company, and I am very interested in this role.\n" +
-                    "\n" +
-                    "My key skills include Java, Selenium, Manual Testing, Functional Testing, and API Testing. I am sharing my resume with this email for your reference. I would be delighted to provide any additional information or attend an interview at your convenience.\n" +
-                    "\n" +
-                    "Thank you for considering my application.\n" +
-                    "\n" +
-                    "Thanks & Regards,\n" +
-                    "Krishna Indrale\n" +
-                    "krishnaindrale19@gmail.com"+
-                    "9130776570";
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
 
+                    "<p>My name is <b>Krishna Indrale</b>, and I have <b>5.0 years of experience</b> in the Software Testing domain. " +
+                    "I am writing to express my interest in a <b>QA Engineer</b> position at your organization. I would appreciate " +
+                    "the opportunity to be considered for any suitable openings that match my profile.</p>" +
+
+                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>Programming Language:</b> Java</li>" +
+                    "<li>✔️ <b>Automation Tools:</b> Selenium, Playwright</li>" +
+                    "<li>✔️ <b>API Testing:</b> Rest Assured</li>" +
+                    "<li>✔️ <b>Testing Types:</b> Manual Testing, Functional Testing, API Testing</li>" +
+                    "<li>✔️ <b>Automation Testing:</b> Test Automation using Selenium & Playwright</li>" +
+                    "</ul>" +
+
+                    "<p>In my professional experience, I have been involved in designing and executing test cases, " +
+                    "performing manual and automation testing, validating APIs, and ensuring the delivery of high-quality " +
+                    "software. I have experience working closely with development teams to identify and resolve defects " +
+                    "efficiently.</p>" +
+
+                    "<p><b>Total Experience:</b> 5.0 years<br>" +
+                    "<b>Current Location:</b> Pune, India</p>" +
+
+                    "<p>Please find my resume attached for your review. I would be glad to discuss how my skills and " +
+                    "experience align with your team’s requirements.</p>" +
+
+                    "<p>Thanks & Regards,<br>" +
+                    "Krishna Indrale<br>" +
+                    "📧 <a href= 'krishnaindrale19@gmail.com'>krishnaindrale19@gmail.com</a><br>" +
+                    "📞 9130776570</p>";
 
 }
 
