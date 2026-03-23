@@ -13,7 +13,7 @@ import org.apache.pdfbox.text.PDFTextStripper;
 
 public class ExtractHREmailsFromPDF {
 
-    private static final int GMAIL_BCC_LIMIT = 499;
+    private static final int GMAIL_BCC_LIMIT = 450;
 
     public static void main(String[] args) {
         extractEmails("C:\\Users\\HP\\OneDrive\\Pictures\\Documents\\GitHub\\NaukariProfileUpdate\\src\\test\\resources\\Emailpdf\\Hyderabad.pdf");

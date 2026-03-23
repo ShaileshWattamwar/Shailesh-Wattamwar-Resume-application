@@ -345,6 +345,49 @@ public class EmailData {
                     "📧 <a href= 'krishnaindrale19@gmail.com'>krishnaindrale19@gmail.com</a><br>" +
                     "📞 9130776570</p>";
 
+
+    public static String VINAYAK_EMAIL_SUBJECT = " Application for Senior SDET/Lead SDET| 10.4 Years Of Experience | Immediately Available | 7798748292";
+
+    public static final String VINAYAK_EMAIL_BODY =
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
+
+                    "<p>My name is <b>Vinayak Shriram Badgujar</b>, and I have <b>10.4 years of experience</b> in the Software Testing domain. " +
+                    "I am writing to express my interest in a <b>Senior/Lead SDET</b> role at your organization. I am confident that my background " +
+                    "and expertise align well with your requirements.</p>" +
+
+                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>Automation Testing:</b> Playwright (JS/TS), Selenium WebDriver, TestNG, Maven, Framework Design, Page Object Model, TestRigor</li>" +
+                    "<li>✔️ <b>Manual & API Testing:</b> Functional, Regression, Smoke Testing; Postman, REST API Validation</li>" +
+                    "<li>✔️ <b>Test Management & Leadership:</b> Test Planning (Scoping, Estimation, Budgeting), Execution, Reporting, Mentoring, Stakeholder Management</li>" +
+                    "<li>✔️ <b>Programming & Scripting:</b> Java, OOP Concepts, TypeScript, JavaScript, Unix Scripting, Collections, Exception Handling</li>" +
+                    "<li>✔️ <b>CI/CD & Deployment:</b> Jenkins, CI/CD Pipelines, AWS, Git, Bitbucket, GitHub</li>" +
+                    "<li>✔️ <b>Databases & Monitoring:</b> PostgreSQL, SQL, Bugsnag, Kibana</li>" +
+                    "<li>✔️ <b>Defect Management & Methodologies:</b> JIRA, TestRail, Agile Scrum, Defect Tracking</li>" +
+                    "<li>✔️ <b>Soft Skills:</b> Critical Thinking, Problem-Solving, Effective Communication, Time Management</li>" +
+                    "</ul>" +
+
+                    "<p>In my professional experience, I have been involved in designing and executing test strategies, building automation frameworks, " +
+                    "leading teams, and ensuring high-quality software delivery. I have worked closely with cross-functional teams to identify, track, " +
+                    "and resolve defects efficiently.</p>" +
+
+                    "<p><b>Notice Period:</b> Immediately Available<br>" +
+                    "<b>Current CTC:</b> 23.0 LPA<br>" +
+                    "<b>Total Experience:</b> 10.4 years<br>" +
+                    "<b>Current Location:</b> Mumbai<br>" +
+                    "<b>Open to Relocate:</b> Mumbai / Pune / Hyderabad / Bangalore</p>" +
+
+                    "<p>Please find my resume attached for your review. I would welcome the opportunity to discuss how my skills and experience " +
+                    "can contribute to your team.</p>" +
+
+                    "<p>Thanks & Regards,<br>" +
+                    "Vinayak Badgujar<br>" +
+                    "📧 <a href='mailto:vinayakbadgujar29@gmail.com'>vinayakbadgujar29@gmail.com</a><br>" +
+                    "📞 9028490824</p>";
+    ;
 }
 
 
