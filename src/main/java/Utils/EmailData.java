@@ -346,7 +346,7 @@ public class EmailData {
                     "📞 9130776570</p>";
 
 
-    public static String VINAYAK_EMAIL_SUBJECT = " Application for Senior SDET/Lead SDET| 10.4 Years Of Experience | Immediately Available | 7798748292";
+    public static String VINAYAK_EMAIL_SUBJECT = " Application for Senior SDET/Lead SDET| 10.4 Years Of Experience | Immediately Available | 9028490824";
 
     public static final String VINAYAK_EMAIL_BODY =
             "<p>Hello,<br>" +
