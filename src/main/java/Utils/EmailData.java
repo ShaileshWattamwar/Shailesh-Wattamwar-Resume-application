@@ -190,13 +190,13 @@ public class EmailData {
                     "📞 <a href='tel:+919104601838'>+91 9104601838</a></p>";
 
 
-    public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.1 YOE| 30Days Notice Period|8975660751";
+    public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.2 YOE| Serving Notice Period|8975660751";
 
     public static final String GANESH_EMAIL_BODY =
             "<p>Hello,<br>" +
                     "Greetings of the day!</p>" +
 
-                    "<p>My name is <b>Ganesh Suresh Kalkote</b>, and I have <b>5.1 years of experience</b> " +
+                    "<p>My name is <b>Ganesh Suresh Kalkote</b>, and I have <b>5.2+ years of experience</b> " +
                     "in the software testing field. I am writing to express my interest in a <b>SDET</b> " +
                     "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
 
