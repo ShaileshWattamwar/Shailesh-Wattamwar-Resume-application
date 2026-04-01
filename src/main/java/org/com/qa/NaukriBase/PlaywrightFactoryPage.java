@@ -52,7 +52,7 @@ public class PlaywrightFactoryPage {
         final String anchalEmailPassKey = "vfehlvcsciwiwfdz";
         EmailUtils emailUtils = new EmailUtils();
         emailUtils.deleteExistingPdfs(HR_EMAIL_PATH);
-        String testingSubject= "Today Testing Jobs Across India - "+getTodayDateString("MMM dd - yyyy");
+        String testingSubject= "Today Testing Jobs Across India - "+getTodayDateString("MMM d - yyyy");
         emailUtils.downloadPdfAttachments("sushj2405@gmail.com", sushantEmailPassKey,testingSubject,HR_EMAIL_PATH);
         //dev pdf download
 //        String devSubject= "Paid Exp Dev Jobs] PaidExperienceJavaJobs Jobs for : "+getTodayDateString("d-M-yyyy");
