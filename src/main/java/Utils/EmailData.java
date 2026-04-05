@@ -116,43 +116,53 @@ public class EmailData {
                     "✉️ <a href='mailto:yadavpriya73028@gmail.com'>yadavpriya73028@gmail.com</a><br>" +
                     "🔗 <a href='https://www.linkedin.com/in/' target='_blank'>LinkedIn Profile</a></p>";
 
-    public static String ANIKET_EMAIL_SUBJECT = "Manual & QA Automation Tester | 3.9 YOE | Serving Notice Period | 8551042986";
+    public static String ANIKET_EMAIL_SUBJECT = "Manual & QA Automation Tester | 4 YOE | 8551042986";
     public static final String ANIKET_EMAIL_BODY =
-            "<p>Hello,<br>" +
-                    "Greetings of the day!</p>" +
+    	    "<p>Hello,<br>" +
+    	    "Greetings of the day!</p>" +
 
-                    "<p>My name is <b>Aniket Potdar</b>, and I have <b>3.9 years of experience</b> " +
-                    "as a <b>Senior QA Test Engineer</b> at <b>Wipro Ltd.</b> " +
-                    "I am writing to express my interest in a <b>Manual & QA Automation Test Engineer</b> " +
-                    "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+    	    "<p>My name is <b>Aniket Kalyankar</b>, and I have <b>4 years of experience</b> " +
+    	    "as a <b>Test Engineer</b> at <b>Wipro Ltd.</b> " +
+    	    "I am writing to express my interest in a <b>Manual & QA Automation Test Engineer</b> " +
+    	    "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
 
-                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+    	    "<p>I am a results-driven QA professional with strong experience in both manual and automation testing " +
+    	    "across enterprise-scale applications in the BFSI domain. I bring a combination of strong technical skills " +
+    	    "and soft skills such as attention to detail, effective client communication, learning agility, collaboration, " +
+    	    "and an ownership mindset toward quality deliverables.</p>" +
 
-                    "<p><b>Skills:</b></p>" +
-                    "<ul>" +
-                    "<li>✔️ <b>Automation Testing:</b> BDD using Cucumber, basic Selenium WebDriver & JUnit</li>" +
-                    "<li>✔️ <b>Manual Testing:</b> Functional Testing, Regression Testing, Smoke Testing, UAT, SIT, API Testing using Postman</li>" +
-                    "<li>✔️ <b>Programming & Tools:</b> Unix Scripting, Jira, Swagger</li>" +
-                    "<li>✔️ <b>Databases:</b> Oracle SQL</li>" +
-                    "<li>✔️ <b>Defect Management & Methodologies:</b> Test Planning, Agile Scrum, Waterfall</li>" +
-                    "<li>✔️ <b>Customer Engagement:</b> AUAT/APROD calls, requirement clarification, issue resolution</li>" +
-                    "</ul>" +
+    	    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
 
-                    "<p>I have worked on designing and executing test cases, performing database validations, validating file outputs (XLSX, CSV, TXT), " +
-                    "and supporting migration projects to ensure high-quality releases under strict timelines.</p>" +
+    	    "<p><b>Skills:</b></p>" +
+    	    "<ul>" +
+    	    "<li>✔️ <b>Testing Skills:</b> Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, System Integration Testing (SIT), UAT, Cross-Browser Testing, Database Validation</li>" +
+    	    "<li>✔️ <b>Automation Testing:</b> Selenium WebDriver (Java), Cucumber BDD, TestNG, Hybrid & Data-Driven Frameworks, Page Object Model (POM)</li>" +
+    	    "<li>✔️ <b>API & Integration Testing:</b> REST API testing using Rest Assured and Postman, API contract validation using Swagger</li>" +
+    	    "<li>✔️ <b>Programming & Tools:</b> Java, IntelliJ IDEA, Jira, GitHub, Jenkins, CI/CD</li>" +
+    	    "<li>✔️ <b>Development Models:</b> Agile (Scrum), Waterfall, SDLC</li>" +
+    	    "<li>✔️ <b>Databases:</b> Oracle SQL</li>" +
+    	    "<li>✔️ <b>Customer Engagement:</b> AUAT/APROD calls, requirement walkthroughs, clarification sessions, and issue resolution with global stakeholders (EMEA, NAM, APAC, LATAM)</li>" +
+    	    "</ul>" +
 
-                    "<p><b>Notice Period:</b> Serving notice period<br>" +
-                    "<b>Current CTC:</b> 7 LPA<br>" +
-                    "<b>Total Experience:</b> 3.9 years<br>" +
-                    "<b>Current Location:</b> Pune</p>" +
+    	    "<p>I have hands-on experience in designing and executing manual and automated test cases, validating backend data " +
+    	    "using Oracle SQL, testing APIs, verifying system-generated file outputs, and ensuring end-to-end workflow correctness. " +
+    	    "While my recent experience includes workflow-driven and data-intensive platforms, I am highly adaptable and comfortable " +
+    	    "working across a wide range of application types, domains, and testing requirements. I enjoy learning new tools, " +
+    	    "technologies, and business domains as needed to deliver high-quality outcomes.</p>" +
 
-                    "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+    	    "<p>I am known for my strong collaboration skills, proactive communication with clients and stakeholders, " +
+    	    "and ability to work effectively under tight timelines while maintaining quality standards.</p>" +
 
-                    "<p>Thanks & Regards,<br>" +
-                    "Aniket Potdar<br>" +
-                    "📞 <a href='tel:+918551042986'>+91 8551042986</a><br>" +
-                    "✉️ <a href='mailto:aniketpotdar88@gmail.com'>aniketpotdar88@gmail.com</a><br>" +
-                    "🔗 <a href='https://www.linkedin.com/in/aniket-potdar-61a24b197/' target='_blank'>LinkedIn Profile</a></p>";
+    	    "<p><b>Notice Period:</b> 60 Days<br>" +
+    	    "<b>Current CTC:</b> 7.9 LPA<br>" +
+    	    "<b>Total Experience:</b> 4 years<br>" +
+    	    "<b>Current Location:</b> Pune</p>" +
+
+    	    "<p>Please find my CV attached for your reference. I look forward to any suitable opportunities you may have.</p>" +
+
+    	    "<p>Thanks & Regards,<br>" +
+    	    "Aniket Kalyankar<br>" +
+    	    "📞 <a href='tel:+918551042986'>+91 8551042986</a></p>";
 
     public static String ANCHAL_EMAIL_SUBJECT = "Application for Software Engineer / Full Stack Developer Position | Serving Notice Period | 9104601838";
     public static final String ANCHAL_EMAIL_BODY =
