@@ -48,12 +48,12 @@ public class PlaywrightFactoryPage {
 
     @BeforeSuite
     public void emailPdfCleanUpAndDownloadLatest(){
-        final String sushantEmailPassKey = "wjsltwldxxjvpwyl";
+        final String rajuEmailPassKey = "lzcovpirefbjajlm";
         final String anchalEmailPassKey = "vfehlvcsciwiwfdz";
         EmailUtils emailUtils = new EmailUtils();
         emailUtils.deleteExistingPdfs(HR_EMAIL_PATH);
         String testingSubject= "Today Testing Jobs Across India - "+getTodayDateString("MMM d - yyyy");
-        emailUtils.downloadPdfAttachments("ketan.backup22@gmail.com", sushantEmailPassKey,testingSubject,HR_EMAIL_PATH);
+        emailUtils.downloadPdfAttachments("rajugodamwar@gmail.com", rajuEmailPassKey,testingSubject,HR_EMAIL_PATH);
         //dev pdf download
 //        String devSubject= "Paid Exp Dev Jobs] PaidExperienceJavaJobs Jobs for : "+getTodayDateString("d-M-yyyy");
 //        emailUtils.downloadPdfAttachments("anchalsingh1029@gmail.com", anchalEmailPassKey,devSubject,HR_EMAIL_PATH);
