@@ -37,6 +37,7 @@ public class SendEmailTest extends PlaywrightFactoryPage {
     private final String nikhilEmailPassKey= "rmunucldudesopqo";
     private final String krishnaEmailPasskey = "mkkyctaiesuwrvag";
     private final String vinayakEmailPasskey ="npqkkvdajurikpyq";
+    private final String yogirajEmailPasskey = "tzocybojsboabadp";
 
     @Test
     public void sendEmail() {
@@ -57,6 +58,8 @@ public class SendEmailTest extends PlaywrightFactoryPage {
             emailUtils.sendEmailToBCC("em.nikhilmali@gmail.com", nikhilEmailPassKey, HR_Emails, NIKHIL_EMAIL_SUBJECT, NIKHIL_EMAIL_BODY, NIKHIL_RESUME_PATH);
             emailUtils.sendEmailToBCC("krishnaindrale19@gmail.com", krishnaEmailPasskey, HR_Emails, KRISHNA_EMAIL_SUBJECT, KRISHNA_EMAIL_BODY, KRISHNA_RESUME_PATH);
             emailUtils.sendEmailToBCC("vinayakbadgujar29@gmail.com", vinayakEmailPasskey, HR_Emails, VINAYAK_EMAIL_SUBJECT, VINAYAK_EMAIL_BODY, VINAYAK_RESUME_PATH);
+            emailUtils.sendEmailToBCC("yogirajpothu@gmail.com", yogirajEmailPasskey, HR_Emails, YOGIRAJ_EMAIL_SUBJECT, YOGIRAJ_EMAIL_BODY, YOGIRAJ_RESUME_PATH);
+
 
         }
         System.out.println("Total Email send to HR's are : "+ totalHRMailCount);

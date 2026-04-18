@@ -397,7 +397,45 @@ public class EmailData {
                     "Vinayak Badgujar<br>" +
                     "📧 <a href='mailto:vinayakbadgujar29@gmail.com'>vinayakbadgujar29@gmail.com</a><br>" +
                     "📞 9028490824</p>";
+
     ;
+
+	public static String YOGIRAJ_EMAIL_SUBJECT = "Application for Java Developer | Fresher | MCA Graduate | 8187886261";
+
+	public static final String YOGIRAJ_EMAIL_BODY =
+			"<p>Hello,<br>" +
+					"Greetings of the day!</p>" +
+
+					"<p>My name is <b>Yogiraj Pothu</b>, and I am a <b>fresh MCA graduate</b> " +
+					"with strong knowledge of <b>Java, Spring Boot, and MySQL</b>. " +
+					"I am writing to express my interest in a <b>Java Developer</b> " +
+					"position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+
+					"<p><b>Below are my skill sets and details for your reference:</b></p>" +
+
+					"<p><b>Skills:</b></p>" +
+					"<ul>" +
+					"<li>✔️ <b>Programming Language:</b> Java (Core Java, OOP, Collections, Exception Handling)</li>" +
+					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, REST APIs, MVC Architecture</li>" +
+					"<li>✔️ <b>Database:</b> MySQL, SQL (Joins, Subqueries, Indexing, Stored Procedures)</li>" +
+					"<li>✔️ <b>Developer Tools & IDEs:</b> Eclipse, IntelliJ IDEA, VS Code, Git</li>" +
+					"<li>✔️ <b>Software Development:</b> SDLC, Agile Methodology, Problem Solving, Debugging</li>" +
+					"</ul>" +
+
+					"<p>I have hands-on experience building a <b>Student Management System</b> using Spring Boot and MySQL, " +
+					"and I have completed a data analytics project for RSVP Movies using advanced SQL. " +
+					"I am a fast learner, self-motivated, and eager to contribute to real-world software development projects.</p>" +
+
+					"<p><b>Availability:</b> Immediate Joiner<br>" +
+					"<b>Experience:</b> Fresher (MCA, 2025)<br>" +
+					"<b>Current Location:</b> Hyderabad, Telangana</p>" +
+
+					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+
+					"<p>Thanks & Regards,<br>" +
+					"Yogiraj Pothu<br>" +
+					"✉️ <a href='mailto:yogirajpothu@gmail.com'>yogirajpothu@gmail.com</a><br>" +
+					"📞 8187886261</p>";
 }
 
 
