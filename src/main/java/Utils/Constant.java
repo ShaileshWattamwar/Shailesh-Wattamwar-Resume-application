@@ -19,7 +19,7 @@ public class Constant {
     public static String KRISHNA_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Krishna_Indrale_QA_Engineer_CV_2026.pdf";
     public static String VINAYAK_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Vinayak_Badgujar_10.6Yrs_QA_Lead.pdf";
     public static String YOGIRAJ_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Yogiraj_Pothu_Resume.pdf";
-
+    public static String SRINU_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Srinuvasrao_Jetti_Java_Developer.pdf";
 
     // Pdf files path
     public static String HR_EMAIL_PATH = System.getProperty("user.dir") + File.separator + "src" + File.separator + "test" + File.separator + "resources" + File.separator + "Emailpdf";
