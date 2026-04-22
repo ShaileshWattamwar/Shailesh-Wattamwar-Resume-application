@@ -266,7 +266,7 @@ public class EmailData {
 
                     "<p><b>Notice Period:</b> Immediate Joiner<br>" +
                     "<b>Total Experience:</b> 5.8 years<br>" +
-                    "<b>Current Location:</b> Nagpur</p>" +
+                    "<b>Current Location:</b> Pune</p>" +
 
                     "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
 
