@@ -238,7 +238,7 @@ public class EmailData {
                     "✉️ <a href='mailto:gkalkote2026@gmail.com'>gkalkote2026@gmail.com</a><br>" +
                     "📞 8975660751</p>";
 
-    public static String TRUPTI_EMAIL_SUBJECT = "Application for Automation QA Engineer| 5 YOE| 30Days Notice Period|9172438450";
+    public static String TRUPTI_EMAIL_SUBJECT = "Application for Automation QA Engineer| 5 YOE| Immediate Joiner |9172438450";
 
     public static final String TRUPTI_EMAIL_BODY =
             "<p>Hello,<br>" +
@@ -264,8 +264,8 @@ public class EmailData {
                     "<p>I have successfully led test planning activities, developed automation frameworks, and implemented test strategies that have improved test coverage and reduced manual effort. " +
                     "My collaborative approach with cross-functional teams has resulted in increased efficiency and faster release cycles.</p>" +
 
-                    "<p><b>Notice Period:</b> Serving notice period<br>" +
-                    "<b>Total Experience:</b> 5.1 years<br>" +
+                    "<p><b>Notice Period:</b> Immediate Joiner<br>" +
+                    "<b>Total Experience:</b> 5.8 years<br>" +
                     "<b>Current Location:</b> Nagpur</p>" +
 
                     "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
