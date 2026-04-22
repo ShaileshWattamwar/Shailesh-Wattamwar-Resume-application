@@ -238,13 +238,13 @@ public class EmailData {
                     "✉️ <a href='mailto:gkalkote2026@gmail.com'>gkalkote2026@gmail.com</a><br>" +
                     "📞 8975660751</p>";
 
-    public static String TRUPTI_EMAIL_SUBJECT = "Application for Automation QA Engineer| 5 YOE| Immediate Joiner |9172438450";
+    public static String TRUPTI_EMAIL_SUBJECT = "Application for Automation QA Engineer| 5+ YOE| Immediate Joiner |9172438450";
 
     public static final String TRUPTI_EMAIL_BODY =
             "<p>Hello,<br>" +
                     "Greetings of the day!</p>" +
 
-                    "<p>My name is <b>Trupti Rajendra Ahir</b>, and I have <b>5.1 years of experience</b> " +
+                    "<p>My name is <b>Trupti Rajendra Ahir</b>, and I have <b>5.8 years of experience</b> " +
                     "in the software testing field. I am writing to express my interest in a <b>Senior Test Engineer</b> " +
                     "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
 
