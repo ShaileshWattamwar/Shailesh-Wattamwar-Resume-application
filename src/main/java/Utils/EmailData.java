@@ -436,6 +436,45 @@ public class EmailData {
 					"Yogiraj Pothu<br>" +
 					"✉️ <a href='mailto:yogirajpothu@gmail.com'>yogirajpothu@gmail.com</a><br>" +
 					"📞 8187886261</p>";
+
+
+	public static String SRINUVASRAO_EMAIL_SUBJECT = "Application for Java Developer | 2 YOE | Spring Boot | Microservices | 7995294468";
+
+	public static final String SRINUVASRAO_EMAIL_BODY =
+			"<p>Hello,<br>" +
+					"Greetings of the day!</p>" +
+
+					"<p>My name is <b>Srinuvasrao Jetti</b>, and I have <b>2 years of experience</b> " +
+					"in backend software development. I am writing to express my interest in a <b>Java Developer</b> " +
+					"position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+
+					"<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+
+					"<p><b>Skills:</b></p>" +
+					"<ul>" +
+					"<li>✔️ <b>Programming Language:</b> Java (Advanced Java, OOP, Collections, Streams, Exception Handling)</li>" +
+					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, Spring MVC, Spring Data JPA, REST APIs, Microservices Architecture</li>" +
+					"<li>✔️ <b>Inter-service Communication:</b> WebClient, Service Registry</li>" +
+					"<li>✔️ <b>Databases:</b> MySQL, SQL (Joins, Subqueries, Indexing, Stored Procedures)</li>" +
+					"<li>✔️ <b>Caching & Containerization:</b> Redis, Docker</li>" +
+					"<li>✔️ <b>Developer Tools:</b> Maven, Git, GitHub, Postman, IntelliJ IDEA</li>" +
+					"<li>✔️ <b>Methodologies:</b> Agile, Scrum, SDLC, Debugging, Code Review</li>" +
+					"</ul>" +
+
+					"<p>I have hands-on experience building a <b>full-featured HR Application</b> (Recruitment + Payroll System) " +
+					"with end-to-end microservices for employee management, recruiter workflows, payroll processing, and analytics. " +
+					"I have implemented Redis caching, Dockerized microservices, and consistently delivered features within Agile sprint timelines.</p>" +
+
+					"<p><b>Notice Period:</b> Available to join immediately / 30 days<br>" +
+					"<b>Total Experience:</b> ~2 Years<br>" +
+					"<b>Current Location:</b> Hyderabad, Telangana</p>" +
+
+					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+
+					"<p>Thanks & Regards,<br>" +
+					"Srinuvasrao Jetti<br>" +
+					"✉️ <a href='mailto:srinujetti6@gmail.com'>srinujetti6@gmail.com</a><br>" +
+					"📞 7995294468</p>";
 }
 
 
