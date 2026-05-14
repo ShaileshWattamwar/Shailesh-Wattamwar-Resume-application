@@ -318,7 +318,7 @@ public class EmailData {
                     "✉️ <a href='mailto:em.nikhilmali@gmail.com'>em.nikhilmali@gmail.com</a><br>" +
                     "📞 9158338899</p>";
 
-    public static String KRISHNA_EMAIL_SUBJECT = "Application for QA Engineer | Serving notice Period |LWD 9April";
+    public static String KRISHNA_EMAIL_SUBJECT = "Application for QA Engineer | Serving notice Period |Immediate Joiner";
 
     public static final String KRISHNA_EMAIL_BODY =
             "<p>Hello,<br>" +
@@ -353,7 +353,7 @@ public class EmailData {
                     "<p>Thanks & Regards,<br>" +
                     "Krishna Indrale<br>" +
                     "📧 <a href= 'krishnaindrale19@gmail.com'>krishnaindrale19@gmail.com</a><br>" +
-                    "📞 9130776570</p>";
+                    "📞 8446543793</p>";
 
 
     public static String VINAYAK_EMAIL_SUBJECT = " Application for Senior SDET/Lead SDET| 10.4 Years Of Experience | Immediately Available | 9028490824";
