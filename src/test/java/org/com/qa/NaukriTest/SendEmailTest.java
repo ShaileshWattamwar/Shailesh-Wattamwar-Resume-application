@@ -58,7 +58,7 @@ public class SendEmailTest extends PlaywrightFactoryPage {
             emailUtils.sendEmailToBCC("gkalkote2026@gmail.com", ganeshEmailPassKey, HR_Emails, GANESH_EMAIL_SUBJECT, GANESH_EMAIL_BODY, GANESH_RESUME_PATH);
             emailUtils.sendEmailToBCC("em.nikhilmali@gmail.com", nikhilEmailPassKey, HR_Emails, NIKHIL_EMAIL_SUBJECT, NIKHIL_EMAIL_BODY, NIKHIL_RESUME_PATH);
             emailUtils.sendEmailToBCC("krishnaindrale19@gmail.com", krishnaEmailPasskey, HR_Emails, KRISHNA_EMAIL_SUBJECT, KRISHNA_EMAIL_BODY, KRISHNA_RESUME_PATH);
-            emailUtils.sendEmailToBCC("vinayakbadgujar29@gmail.com", vinayakEmailPasskey, HR_Emails, VINAYAK_EMAIL_SUBJECT, VINAYAK_EMAIL_BODY, VINAYAK_RESUME_PATH);
+//            emailUtils.sendEmailToBCC("vinayakbadgujar29@gmail.com", vinayakEmailPasskey, HR_Emails, VINAYAK_EMAIL_SUBJECT, VINAYAK_EMAIL_BODY, VINAYAK_RESUME_PATH);
             emailUtils.sendEmailToBCC("yogirajpothu@gmail.com", yogirajEmailPasskey, HR_Emails, YOGIRAJ_EMAIL_SUBJECT, YOGIRAJ_EMAIL_BODY, YOGIRAJ_RESUME_PATH);
 //            emailUtils.sendEmailToBCC("srinujetti6@gmail.com",srinuEmailPasskey, HR_Emails, SRINUVASRAO_EMAIL_SUBJECT, SRINUVASRAO_EMAIL_BODY, SRINU_RESUME_PATH);
 
