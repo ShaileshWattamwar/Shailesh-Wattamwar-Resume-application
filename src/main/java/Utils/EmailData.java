@@ -307,7 +307,7 @@ public class EmailData {
 
                     "<p><b>Total Experience:</b> 3 years<br>" +
                     "<b>Current CTC:</b> 7.5 LPA<br>" +
-                    "<b>Notice Period:</b> Serving notice period<br>" +
+                    "<b>Notice Period:</b>Immediate Joiner <br>" +
                     "<b>Current Location:</b> Hyderabad, India</p>" +
 
                     "<p>Please find my resume attached for your review. I would be glad to discuss how my skills and " +

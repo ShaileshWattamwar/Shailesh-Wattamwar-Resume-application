@@ -28,7 +28,7 @@ public class Constant {
     public static String PUNE_HR_EMAIL_PATH = HR_EMAIL_PATH + File.separator + "Pune Mumbai.pdf";
     public static String OTHER_HR_EMAIL_PATH = HR_EMAIL_PATH + File.separator + "Other_Cities.pdf";
     public static String TestingJobs_HR_EMAIL_PATH = HR_EMAIL_PATH + File.separator + "TestingJobs_FullList.pdf";
-    public static String WFH_HR_EMAIL_PATH = HR_EMAIL_PATH + File.separator + "WFH Remote Onsite etc.pdf";
+    public static String WFH_HR_EMAIL_PATH = HR_EMAIL_PATH + File.separator + "WFH Remote Outside India.pdf";
 
     // NOTE:
     // The PDF file name is generated using today's date (d-M-yyyy format).
