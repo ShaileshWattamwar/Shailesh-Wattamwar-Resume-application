@@ -444,32 +444,35 @@ public class EmailData {
 			"<p>Hello,<br>" +
 					"Greetings of the day!</p>" +
 
-					"<p>My name is <b>Srinuvasrao Jetti</b>, and I have <b>2 years of experience</b> " +
-					"in backend software development. I am writing to express my interest in a <b>Java Developer</b> " +
-					"position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+					"<p>My name is <b>Srinuvasrao Jetti</b>, and I have <b>2+ years of experience</b> " +
+					"in backend software development specializing in <b>Java, Spring Boot, and Microservices</b>. " +
+					"I am writing to express my interest in a <b>Java Developer</b> position at your organization " +
+					"and would welcome the opportunity to contribute to your team.</p>" +
 
 					"<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
 
 					"<p><b>Skills:</b></p>" +
 					"<ul>" +
-					"<li>✔️ <b>Programming Language:</b> Java (Advanced Java, OOP, Collections, Streams, Exception Handling)</li>" +
-					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, Spring MVC, Spring Data JPA, REST APIs, Microservices Architecture</li>" +
-					"<li>✔️ <b>Inter-service Communication:</b> WebClient, Service Registry</li>" +
-					"<li>✔️ <b>Databases:</b> MySQL, SQL (Joins, Subqueries, Indexing, Stored Procedures)</li>" +
+					"<li>✔️ <b>Programming Language:</b> Java (Advanced Java, OOP, Collections, Streams, Exception Handling, Multithreading)</li>" +
+					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs</li>" +
+					"<li>✔️ <b>Microservices:</b> Microservices Architecture, WebClient, API Gateway, Service Registry</li>" +
+					"<li>✔️ <b>Databases:</b> MySQL, SQL</li>" +
 					"<li>✔️ <b>Caching & Containerization:</b> Redis, Docker</li>" +
-					"<li>✔️ <b>Developer Tools:</b> Maven, Git, GitHub, Postman, IntelliJ IDEA</li>" +
-					"<li>✔️ <b>Methodologies:</b> Agile, Scrum, SDLC, Debugging, Code Review</li>" +
+					"<li>✔️ <b>DevOps & Tools:</b> Maven, Git, GitHub, Jenkins (Basic), CI/CD Pipelines, Postman, IntelliJ IDEA</li>" +
+					"<li>✔️ <b>Testing & Methodologies:</b> JUnit, Mockito, Agile, Scrum, SDLC, Code Review</li>" +
 					"</ul>" +
 
 					"<p>I have hands-on experience building a <b>full-featured HR Application</b> (Recruitment + Payroll System) " +
 					"with end-to-end microservices for employee management, recruiter workflows, payroll processing, and analytics. " +
-					"I have implemented Redis caching, Dockerized microservices, and consistently delivered features within Agile sprint timelines.</p>" +
+					"I have implemented <b>Redis caching</b>, <b>Dockerized microservices</b>, written <b>JUnit/Mockito unit tests</b>, " +
+					"and consistently delivered features within Agile sprint timelines.</p>" +
 
-					"<p><b>Notice Period:</b> Available to join immediately / 30 days<br>" +
-					"<b>Total Experience:</b> ~2 Years<br>" +
-					"<b>Current Location:</b> Hyderabad, Telangana</p>" +
+					"<p><b>Notice Period:</b> Immediate Joiner<br>" +
+					"<b>Total Experience:</b> 2+ Years<br>" +
+					"<b>Current Location:</b> Hyderabad, Telangana<br>" +
+					"<b>LinkedIn:</b> <a href='https://linkedin.com/in/srinuvasarao-jetti-57286119b'>linkedin.com/in/srinuvasarao-jetti-57286119b</a></p>" +
 
-					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+					"<p>Please find my CV attached for your reference. I look forward to hearing from you.</p>" +
 
 					"<p>Thanks & Regards,<br>" +
 					"Srinuvasrao Jetti<br>" +
