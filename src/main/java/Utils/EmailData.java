@@ -444,7 +444,7 @@ public class EmailData {
 			"<p>Hello,<br>" +
 					"Greetings of the day!</p>" +
 
-					"<p>My name is <b>Srinuvasrao Jetti</b>, and I have <b>2+ years of experience</b> " +
+					"<p>My name is <b>Srinuvas</b>, and I have <b>2+ years of experience</b> " +
 					"in backend software development specializing in <b>Java, Spring Boot, and Microservices</b>. " +
 					"I am writing to express my interest in a <b>Java Developer</b> position at your organization " +
 					"and would welcome the opportunity to contribute to your team.</p>" +
@@ -456,27 +456,27 @@ public class EmailData {
 					"<li>✔️ <b>Programming Language:</b> Java (Advanced Java, OOP, Collections, Streams, Exception Handling, Multithreading)</li>" +
 					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs</li>" +
 					"<li>✔️ <b>Microservices:</b> Microservices Architecture, WebClient, API Gateway, Service Registry</li>" +
-					"<li>✔️ <b>Databases:</b> MySQL, SQL</li>" +
+					"<li>✔️ <b>Security:</b> Keycloak (Authentication & Authorization), Spring Security (Basic), JWT</li>" +
+					"<li>✔️ <b>Databases:</b> MySQL, PostgreSQL, SQL</li>" +
 					"<li>✔️ <b>Caching & Containerization:</b> Redis, Docker</li>" +
-					"<li>✔️ <b>DevOps & Tools:</b> Maven, Git, GitHub, Jenkins (Basic), CI/CD Pipelines, Postman, IntelliJ IDEA</li>" +
+					"<li>✔️ <b>DevOps & Tools:</b> Maven, Git, GitHub, CI/CD Pipelines, Postman, IntelliJ IDEA</li>" +
 					"<li>✔️ <b>Testing & Methodologies:</b> JUnit, Mockito, Agile, Scrum, SDLC, Code Review</li>" +
 					"</ul>" +
 
-					"<p>I have hands-on experience building a <b>full-featured HR Application</b> (Recruitment + Payroll System) " +
-					"with end-to-end microservices for employee management, recruiter workflows, payroll processing, and analytics. " +
-					"I have implemented <b>Redis caching</b>, <b>Dockerized microservices</b>, written <b>JUnit/Mockito unit tests</b>, " +
+					"<p>I have hands-on experience building a <b>full-featured HR Application</b>" +
+					"with end-to-end microservices for employee management, recruiter workflows, and payroll processing. " +
+					"I have implemented Redis caching, <b>Dockerized microservices</b>, written <b>JUnit/Mockito unit tests</b>, " +
 					"and consistently delivered features within Agile sprint timelines.</p>" +
 
 					"<p><b>Notice Period:</b> Immediate Joiner<br>" +
 					"<b>Total Experience:</b> 2+ Years<br>" +
 					"<b>Current Location:</b> Hyderabad, Telangana<br>" +
-					"<b>LinkedIn:</b> <a href='https://linkedin.com/in/srinuvasarao-jetti-57286119b'>linkedin.com/in/srinuvasarao-jetti-57286119b</a></p>" +
 
 					"<p>Please find my CV attached for your reference. I look forward to hearing from you.</p>" +
 
 					"<p>Thanks & Regards,<br>" +
-					"Srinuvasrao Jetti<br>" +
-					"✉️ <a href='mailto:srinujetti6@gmail.com'>srinujetti6@gmail.com</a><br>" +
+					"Srinuvas<br>" +
+					"✉️ <a href='mailto:srinujetti777@gmail.com'>srinujetti777@gmail.com</a><br>" +
 					"📞 7995294468</p>";
 }
 
