@@ -39,7 +39,7 @@ public class SendEmailTest extends PlaywrightFactoryPage {
     private final String krishnaEmailPasskey = "mkkyctaiesuwrvag";
     private final String vinayakEmailPasskey ="npqkkvdajurikpyq";
     private final String yogirajEmailPasskey = "tzocybojsboabadp";
-    private final String srinuEmailPasskey ="txmrmjtqmyvxrqna";
+    private final String srinuEmailPasskey ="uhazywddtdmoowjl";
 
     @Test
     public void sendEmail() {
