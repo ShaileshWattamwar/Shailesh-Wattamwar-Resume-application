@@ -200,13 +200,13 @@ public class EmailData {
                     "📞 <a href='tel:+919104601838'>+91 9104601838</a></p>";
 
 
-    public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.2 YOE| Serving Notice Period|8975660751";
+    public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.5 YOE| Serving Notice Period|8975660751";
 
     public static final String GANESH_EMAIL_BODY =
             "<p>Hello,<br>" +
                     "Greetings of the day!</p>" +
 
-                    "<p>My name is <b>Ganesh Suresh Kalkote</b>, and I have <b>5.2+ years of experience</b> " +
+                    "<p>My name is <b>Ganesh Suresh Kalkote</b>, and I have <b>5.5+ years of experience</b> " +
                     "in the software testing field. I am writing to express my interest in a <b>SDET</b> " +
                     "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
 
@@ -221,15 +221,17 @@ public class EmailData {
                     "<li>✔️ <b>CI/CD & Version Control:</b> Jenkins, Git, Bitbucket</li>" +
                     "<li>✔️ <b>Databases:</b> PostgreSQL, SQL</li>" +
                     "<li>✔️ <b>Defect Management & Methodologies:</b> JIRA, Test Planning, Agile Scrum</li>" +
-                    "</ul>" +
+					"<li>✔️ <b>AI Testing:</b> Validation of AI models using DeepEval</li>" +
+					"</ul>" +
 
                     "<p>I have successfully led test planning activities, developed automation frameworks, and implemented test strategies that have improved test coverage and reduced manual effort. " +
                     "My collaborative approach with cross-functional teams has resulted in increased efficiency and faster release cycles.</p>" +
 
                     "<p><b>Notice Period:</b> Serving notice period<br>" +
-                    "<b>Current CTC:</b> 15.5 LPA<br>" +
-                    "<b>Total Experience:</b> 5.1 years<br>" +
-                    "<b>Current Location:</b> Hyderabad</p>" +
+					"<p><b>Last working Day :</b> 05 Aug 2026<br>" +
+                    "<b>Current CTC:</b> 20 LPA<br>" +
+                    "<b>Total Experience:</b> 5.5 years<br>" +
+                    "<b>Current Location:</b> Pune</p>" +
 
                     "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
 
@@ -318,13 +320,13 @@ public class EmailData {
                     "✉️ <a href='mailto:em.nikhilmali@gmail.com'>em.nikhilmali@gmail.com</a><br>" +
                     "📞 9158338899</p>";
 
-    public static String KRISHNA_EMAIL_SUBJECT = "Application for QA Engineer | Serving notice Period |Immediate Joiner";
+    public static String KRISHNA_EMAIL_SUBJECT = "Application for QA Engineer|5.1YOE |Immediate Joiner";
 
     public static final String KRISHNA_EMAIL_BODY =
             "<p>Hello,<br>" +
                     "Greetings of the day!</p>" +
 
-                    "<p>My name is <b>Krishna Indrale</b>, and I have <b>5.0 years of experience</b> in the Software Testing domain. " +
+                    "<p>My name is <b>Krishna Indrale</b>, and I have <b>5.1 years of experience</b> in the Software Testing domain. " +
                     "I am writing to express my interest in a <b>QA Engineer</b> position at your organization. I would appreciate " +
                     "the opportunity to be considered for any suitable openings that match my profile.</p>" +
 
@@ -332,7 +334,7 @@ public class EmailData {
 
                     "<p><b>Skills:</b></p>" +
                     "<ul>" +
-                    "<li>✔️ <b>Programming Language:</b> Java</li>" +
+                    "<li>✔️ <b>Programming Language:</b> Java, JavaScript</li>" +
                     "<li>✔️ <b>Automation Tools:</b> Selenium, Playwright</li>" +
                     "<li>✔️ <b>API Testing:</b> Rest Assured</li>" +
                     "<li>✔️ <b>Testing Types:</b> Manual Testing, Functional Testing, API Testing</li>" +
@@ -344,7 +346,7 @@ public class EmailData {
                     "software. I have experience working closely with development teams to identify and resolve defects " +
                     "efficiently.</p>" +
 
-                    "<p><b>Total Experience:</b> 5.0 years<br>" +
+                    "<p><b>Total Experience:</b> 5.1 years<br>" +
                     "<b>Current Location:</b> Pune, India</p>" +
 
                     "<p>Please find my resume attached for your review. I would be glad to discuss how my skills and " +
