@@ -116,12 +116,12 @@ public class EmailData {
                     "✉️ <a href='mailto:yadavpriya73028@gmail.com'>yadavpriya73028@gmail.com</a><br>" +
                     "🔗 <a href='https://www.linkedin.com/in/' target='_blank'>LinkedIn Profile</a></p>";
 
-    public static String ANIKET_EMAIL_SUBJECT = "Manual & QA Automation Tester | 4 YOE | 8551042986";
+    public static String ANIKET_EMAIL_SUBJECT = "Manual & QA Automation Tester | 4.4 YOE | 8551042986";
     public static final String ANIKET_EMAIL_BODY =
     	    "<p>Hello,<br>" +
     	    "Greetings of the day!</p>" +
 
-    	    "<p>My name is <b>Aniket Kalyankar</b>, and I have <b>4 years of experience</b> " +
+    	    "<p>My name is <b>Aniket Kalyankar</b>, and I have <b>4.4 years of experience</b> " +
     	    "as a <b>Test Engineer</b> at <b>Wipro Ltd.</b> " +
     	    "I am writing to express my interest in a <b>Manual & QA Automation Test Engineer</b> " +
     	    "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
@@ -153,9 +153,9 @@ public class EmailData {
     	    "<p>I am known for my strong collaboration skills, proactive communication with clients and stakeholders, " +
     	    "and ability to work effectively under tight timelines while maintaining quality standards.</p>" +
 
-    	    "<p><b>Notice Period:</b> 60 Days<br>" +
+    	    "<p><b>Notice Period:</b> 30 Days<br>" +
     	    "<b>Current CTC:</b> 7.9 LPA<br>" +
-    	    "<b>Total Experience:</b> 4 years<br>" +
+    	    "<b>Total Experience:</b> 4.4 years<br>" +
     	    "<b>Current Location:</b> Pune</p>" +
 
     	    "<p>Please find my CV attached for your reference. I look forward to any suitable opportunities you may have.</p>" +
