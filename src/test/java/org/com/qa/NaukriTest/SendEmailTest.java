@@ -22,8 +22,8 @@ public class SendEmailTest extends PlaywrightFactoryPage {
                     PUNE_HR_EMAIL_PATH,
                     HYD_HR_EMAIL_PATH,
                     BANG_HR_EMAIL_PATH,
-                    TestingJobs_HR_EMAIL_PATH,
-                    OTHER_HR_EMAIL_PATH
+                    OTHER_HR_EMAIL_PATH,
+                    TestingJobs_HR_EMAIL_PATH
                   //  DEV_HR_EMAIL_PATH
             )
     );
