@@ -18,7 +18,7 @@ public class SendEmailTest extends PlaywrightFactoryPage {
 
     ArrayList<String> filesPaths = new ArrayList<>(
             Arrays.asList(
-                    WFH_HR_EMAIL_PATH,
+                  //  WFH_HR_EMAIL_PATH,
                     PUNE_HR_EMAIL_PATH,
                     HYD_HR_EMAIL_PATH,
                     BANG_HR_EMAIL_PATH,
