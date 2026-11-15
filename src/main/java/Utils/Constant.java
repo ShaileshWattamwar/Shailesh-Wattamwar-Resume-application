@@ -21,6 +21,7 @@ public class Constant {
     public static String YOGIRAJ_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Yogiraj_Pothu_Resume.pdf";
     public static String SRINU_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Srinuvasrao_Jetti_Java_Developer.pdf";
     public static String PRATIKSHA_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Pratiksha Ahir ETL Resume.pdf";
+    public static String SUBODH_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Subodh_Mohite_QA_JuniorEngineer.pdf";
 
     
     

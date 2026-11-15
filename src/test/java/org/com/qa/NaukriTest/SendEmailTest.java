@@ -41,6 +41,7 @@ public class SendEmailTest extends PlaywrightFactoryPage {
     private final String yogirajEmailPasskey = "tzocybojsboabadp";
     private final String srinuEmailPasskey ="uhazywddtdmoowjl";
     private final String patikshaEmailPasskey ="jickavuvqhprqerk";
+    private final String subodhEMailPasskey =" imiiiccgusvpdzwz";
 
     @Test
     public void sendEmail() {
@@ -59,10 +60,11 @@ public class SendEmailTest extends PlaywrightFactoryPage {
             emailUtils.sendEmailToBCC("truptirahir26@gmail.com", truptiEmailPassKey, HR_Emails, TRUPTI_EMAIL_SUBJECT, TRUPTI_EMAIL_BODY, TRUPTI_RESUME_PATH);
             emailUtils.sendEmailToBCC("gkalkote2026@gmail.com", ganeshEmailPassKey, HR_Emails, GANESH_EMAIL_SUBJECT, GANESH_EMAIL_BODY, GANESH_RESUME_PATH);
  //           emailUtils.sendEmailToBCC("em.nikhilmali@gmail.com", nikhilEmailPassKey, HR_Emails, NIKHIL_EMAIL_SUBJECT, NIKHIL_EMAIL_BODY, NIKHIL_RESUME_PATH);
-            emailUtils.sendEmailToBCC("krishnaindrale19@gmail.com", krishnaEmailPasskey, HR_Emails, KRISHNA_EMAIL_SUBJECT, KRISHNA_EMAIL_BODY, KRISHNA_RESUME_PATH);
+ //           emailUtils.sendEmailToBCC("krishnaindrale19@gmail.com", krishnaEmailPasskey, HR_Emails, KRISHNA_EMAIL_SUBJECT, KRISHNA_EMAIL_BODY, KRISHNA_RESUME_PATH);
 //            emailUtils.sendEmailToBCC("vinayakbadgujar29@gmail.com", vinayakEmailPasskey, HR_Emails, VINAYAK_EMAIL_SUBJECT, VINAYAK_EMAIL_BODY, VINAYAK_RESUME_PATH);
  //           emailUtils.sendEmailToBCC("yogirajpothu@gmail.com", yogirajEmailPasskey, HR_Emails, YOGIRAJ_EMAIL_SUBJECT, YOGIRAJ_EMAIL_BODY, YOGIRAJ_RESUME_PATH);
             emailUtils.sendEmailToBCC("pratikshaahir56@gmail.com", patikshaEmailPasskey, HR_Emails, PRATIKSHA_EMAIL_SUBJECT, PRATIKSHA_EMAIL_BODY, PRATIKSHA_RESUME_PATH);
+            emailUtils.sendEmailToBCC("subodhmohite2026@gmail.com", subodhEMailPasskey, HR_Emails, SUBODH_EMAIL_SUBJECT, SUBODH_EMAIL_BODY, SUBODH_RESUME_PATH);
             //------------------------- Excluding Srinu's client company -------------------
 
             Set<String> emails = HR_Emails.stream()

@@ -200,7 +200,7 @@ public class EmailData {
                     "📞 <a href='tel:+919104601838'>+91 9104601838</a></p>";
 
 
-    public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.5 YOE| Serving Notice Period|8975660751";
+    public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.8 YOE| Serving Notice Period|8975660751";
 
     public static final String GANESH_EMAIL_BODY =
             "<p>Hello,<br>" +
@@ -228,9 +228,9 @@ public class EmailData {
                     "My collaborative approach with cross-functional teams has resulted in increased efficiency and faster release cycles.</p>" +
 
                     "<p><b>Notice Period:</b> Serving notice period<br>" +
-					"<p><b>Last working Day :</b> 05 Aug 2026<br>" +
-                    "<b>Current CTC:</b> 20 LPA<br>" +
-                    "<b>Total Experience:</b> 5.5 years<br>" +
+					"<p><b>Last working Day :</b> 21 Dec 2026<br>" +
+                    "<b>Current CTC:</b> 22 LPA<br>" +
+                    "<b>Total Experience:</b> 5.8 years<br>" +
                     "<b>Current Location:</b> Pune</p>" +
 
                     "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
@@ -515,6 +515,41 @@ public class EmailData {
 	                    "<b>Pratiksha Ahir</b><br>" +
 	                    "✉️ <a href='mailto:pratikshaahir56@gmail.com'>pratikshaahir56@gmail.com</a><br>" +
 	                    "📞 7499595379</p>";
+
+	public static String SUBODH_EMAIL_SUBJECT = "Application for ETL Developer | 3.8 YOE |Immediate Joiner | Informatica PowerCenter |Zoho DataPrep | SQL |7499595379|";
+	public static final String SUBODH_EMAIL_BODY =
+
+			"<p>Hello,<br>" +
+					"Greetings of the day!</p>" +
+					"<p>My name is <b>Pratiksha Ahir</b>, and I have <b>3.8 years of experience</b> " +
+					"in ETL development, data integration, data transformation, and data quality management. " +
+					"I am writing to express my interest in an <b>ETL Developer</b> position at your organization. " +
+					"If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+					"<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+					"<p><b>Skills:</b></p>" +
+					"<ul>" +
+					"<li>✔️ <b>ETL Tools:</b> Informatica PowerCenter, Zoho DataPrep</li>" +
+					"<li>✔️ <b>Databases:</b> Oracle, SQL, PL/SQL, SQL Developer</li>" +
+					"<li>✔️ <b>Informatica Transformations:</b> Source Qualifier, Joiner, Router, Filter, Aggregator, Update Strategy</li>" +
+					"<li>✔️ <b>Scheduling & Production Support:</b> Control-M, Workflow Monitoring, Job Scheduling, Incident Management</li>" +
+					"<li>✔️ <b>Programming & Scripting:</b> Python, UNIX, PuTTY</li>" +
+					"<li>✔️ <b>CRM & Reporting:</b> Zoho CRM, Zoho Analytics, Cognos</li>" +
+					"<li>✔️ <b>Data Engineering:</b> Data Warehousing, Data Cleansing, Data Validation, Data Quality, Data Transformation, Data Migration</li>" +
+					"<li>✔️ <b>Performance & Support:</b> ETL Performance Tuning, Production Support, Root Cause Analysis, ETL Job Troubleshooting</li>" +
+					"</ul>" +
+					"<p>I have hands-on experience in designing and developing complex ETL mappings using Informatica PowerCenter, " +
+					"building automated ETL pipelines using Zoho DataPrep, performing data validation and cleansing, " +
+					"working across STAGE, Integration, ODS, Snapshot, and Data Mart layers, and supporting production ETL workflows.</p>" +
+					"<p>I have also worked with Python for ETL task automation, log analysis, scripting, and data validation, " +
+					"along with SQL and PL/SQL for data extraction, validation, debugging, reporting, and performance tuning.</p>" +
+					"<p><b>Total Experience:</b> 3.8 years<br>" +
+					"<p><b>Notice Period:</b> Immediate Joiner<br>" +
+					"<b>Current Location:</b> Pune</p>" +
+					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+					"<p>Thanks & Regards,<br>" +
+					"<b>Pratiksha Ahir</b><br>" +
+					"✉️ <a href='mailto:pratikshaahir56@gmail.com'>pratikshaahir56@gmail.com</a><br>" +
+					"📞 7499595379</p>";
 }
 
 
