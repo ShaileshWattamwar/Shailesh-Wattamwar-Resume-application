@@ -22,9 +22,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      # 🔥 IMPORTANT STEP – Install Playwright browsers + deps
-      - name: Install Playwright browsers & dependencies
-        run: mvn exec:java -e -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install --with-deps"
 
       # ▶️ Run tests
       - name: Run Playwright Tests
