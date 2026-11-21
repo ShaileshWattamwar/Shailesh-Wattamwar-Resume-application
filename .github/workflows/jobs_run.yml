@@ -10,7 +10,7 @@ on:
 
 jobs:
   playwright-tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout source code
@@ -22,16 +22,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Cache Maven dependencies
-        uses: actions/cache@v4
-        with:
-          path: ~/.m2
-          key: maven-${{ hashFiles('**/pom.xml') }}
-          restore-keys: maven-
-
-      # 🔥 IMPORTANT STEP – Install Playwright browsers + deps
-      - name: Install Playwright browsers & dependencies
-        run: mvn exec:java -e -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install --with-deps"
 
       # ▶️ Run tests
       - name: Run Playwright Tests
