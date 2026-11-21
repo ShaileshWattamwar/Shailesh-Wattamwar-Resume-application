@@ -63,8 +63,8 @@ public class SendEmailTest extends PlaywrightFactoryPage {
  //           emailUtils.sendEmailToBCC("krishnaindrale19@gmail.com", krishnaEmailPasskey, HR_Emails, KRISHNA_EMAIL_SUBJECT, KRISHNA_EMAIL_BODY, KRISHNA_RESUME_PATH);
 //            emailUtils.sendEmailToBCC("vinayakbadgujar29@gmail.com", vinayakEmailPasskey, HR_Emails, VINAYAK_EMAIL_SUBJECT, VINAYAK_EMAIL_BODY, VINAYAK_RESUME_PATH);
  //           emailUtils.sendEmailToBCC("yogirajpothu@gmail.com", yogirajEmailPasskey, HR_Emails, YOGIRAJ_EMAIL_SUBJECT, YOGIRAJ_EMAIL_BODY, YOGIRAJ_RESUME_PATH);
-            emailUtils.sendEmailToBCC("pratikshaahir56@gmail.com", patikshaEmailPasskey, HR_Emails, PRATIKSHA_EMAIL_SUBJECT, PRATIKSHA_EMAIL_BODY, PRATIKSHA_RESUME_PATH);
-            emailUtils.sendEmailToBCC("subodhmohite2026@gmail.com", subodhEMailPasskey, HR_Emails, SUBODH_EMAIL_SUBJECT, SUBODH_EMAIL_BODY, SUBODH_RESUME_PATH);
+  //          emailUtils.sendEmailToBCC("pratikshaahir56@gmail.com", patikshaEmailPasskey, HR_Emails, PRATIKSHA_EMAIL_SUBJECT, PRATIKSHA_EMAIL_BODY, PRATIKSHA_RESUME_PATH);
+    //        emailUtils.sendEmailToBCC("subodhmohite2026@gmail.com", subodhEMailPasskey, HR_Emails, SUBODH_EMAIL_SUBJECT, SUBODH_EMAIL_BODY, SUBODH_RESUME_PATH);
             //------------------------- Excluding Srinu's client company -------------------
 
             Set<String> emails = HR_Emails.stream()
