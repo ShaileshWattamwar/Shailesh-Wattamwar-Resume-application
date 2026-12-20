@@ -118,51 +118,51 @@ public class EmailData {
 
     public static String ANIKET_EMAIL_SUBJECT = "Manual & QA Automation Tester | 4.4 YOE | 8551042986";
     public static final String ANIKET_EMAIL_BODY =
-    	    "<p>Hello,<br>" +
-    	    "Greetings of the day!</p>" +
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
 
-    	    "<p>My name is <b>Aniket Kalyankar</b>, and I have <b>4.4 years of experience</b> " +
-    	    "as a <b>Test Engineer</b> at <b>Wipro Ltd.</b> " +
-    	    "I am writing to express my interest in a <b>Manual & QA Automation Test Engineer</b> " +
-    	    "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+                    "<p>My name is <b>Aniket Kalyankar</b>, and I have <b>4.4 years of experience</b> " +
+                    "as a <b>Test Engineer</b> at <b>Wipro Ltd.</b> " +
+                    "I am writing to express my interest in a <b>Manual & QA Automation Test Engineer</b> " +
+                    "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
 
-    	    "<p>I am a results-driven QA professional with strong experience in both manual and automation testing " +
-    	    "across enterprise-scale applications in the BFSI domain. I bring a combination of strong technical skills " +
-    	    "and soft skills such as attention to detail, effective client communication, learning agility, collaboration, " +
-    	    "and an ownership mindset toward quality deliverables.</p>" +
+                    "<p>I am a results-driven QA professional with strong experience in both manual and automation testing " +
+                    "across enterprise-scale applications in the BFSI domain. I bring a combination of strong technical skills " +
+                    "and soft skills such as attention to detail, effective client communication, learning agility, collaboration, " +
+                    "and an ownership mindset toward quality deliverables.</p>" +
 
-    	    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
 
-    	    "<p><b>Skills:</b></p>" +
-    	    "<ul>" +
-    	    "<li>✔️ <b>Testing Skills:</b> Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, System Integration Testing (SIT), UAT, Cross-Browser Testing, Database Validation</li>" +
-    	    "<li>✔️ <b>Automation Testing:</b> Selenium WebDriver (Java), Cucumber BDD, TestNG, Hybrid & Data-Driven Frameworks, Page Object Model (POM)</li>" +
-    	    "<li>✔️ <b>API & Integration Testing:</b> REST API testing using Rest Assured and Postman, API contract validation using Swagger</li>" +
-    	    "<li>✔️ <b>Programming & Tools:</b> Java, IntelliJ IDEA, Jira, GitHub, Jenkins, CI/CD</li>" +
-    	    "<li>✔️ <b>Development Models:</b> Agile (Scrum), Waterfall, SDLC</li>" +
-    	    "<li>✔️ <b>Databases:</b> Oracle SQL</li>" +
-    	    "<li>✔️ <b>Customer Engagement:</b> AUAT/APROD calls, requirement walkthroughs, clarification sessions, and issue resolution with global stakeholders (EMEA, NAM, APAC, LATAM)</li>" +
-    	    "</ul>" +
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>Testing Skills:</b> Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, System Integration Testing (SIT), UAT, Cross-Browser Testing, Database Validation</li>" +
+                    "<li>✔️ <b>Automation Testing:</b> Selenium WebDriver (Java), Cucumber BDD, TestNG, Hybrid & Data-Driven Frameworks, Page Object Model (POM)</li>" +
+                    "<li>✔️ <b>API & Integration Testing:</b> REST API testing using Rest Assured and Postman, API contract validation using Swagger</li>" +
+                    "<li>✔️ <b>Programming & Tools:</b> Java, IntelliJ IDEA, Jira, GitHub, Jenkins, CI/CD</li>" +
+                    "<li>✔️ <b>Development Models:</b> Agile (Scrum), Waterfall, SDLC</li>" +
+                    "<li>✔️ <b>Databases:</b> Oracle SQL</li>" +
+                    "<li>✔️ <b>Customer Engagement:</b> AUAT/APROD calls, requirement walkthroughs, clarification sessions, and issue resolution with global stakeholders (EMEA, NAM, APAC, LATAM)</li>" +
+                    "</ul>" +
 
-    	    "<p>I have hands-on experience in designing and executing manual and automated test cases, validating backend data " +
-    	    "using Oracle SQL, testing APIs, verifying system-generated file outputs, and ensuring end-to-end workflow correctness. " +
-    	    "While my recent experience includes workflow-driven and data-intensive platforms, I am highly adaptable and comfortable " +
-    	    "working across a wide range of application types, domains, and testing requirements. I enjoy learning new tools, " +
-    	    "technologies, and business domains as needed to deliver high-quality outcomes.</p>" +
+                    "<p>I have hands-on experience in designing and executing manual and automated test cases, validating backend data " +
+                    "using Oracle SQL, testing APIs, verifying system-generated file outputs, and ensuring end-to-end workflow correctness. " +
+                    "While my recent experience includes workflow-driven and data-intensive platforms, I am highly adaptable and comfortable " +
+                    "working across a wide range of application types, domains, and testing requirements. I enjoy learning new tools, " +
+                    "technologies, and business domains as needed to deliver high-quality outcomes.</p>" +
 
-    	    "<p>I am known for my strong collaboration skills, proactive communication with clients and stakeholders, " +
-    	    "and ability to work effectively under tight timelines while maintaining quality standards.</p>" +
+                    "<p>I am known for my strong collaboration skills, proactive communication with clients and stakeholders, " +
+                    "and ability to work effectively under tight timelines while maintaining quality standards.</p>" +
 
-    	    "<p><b>Notice Period:</b> 30 Days<br>" +
-    	    "<b>Current CTC:</b> 7.9 LPA<br>" +
-    	    "<b>Total Experience:</b> 4.4 years<br>" +
-    	    "<b>Current Location:</b> Pune</p>" +
+                    "<p><b>Notice Period:</b> 30 Days<br>" +
+                    "<b>Current CTC:</b> 7.9 LPA<br>" +
+                    "<b>Total Experience:</b> 4.4 years<br>" +
+                    "<b>Current Location:</b> Pune</p>" +
 
-    	    "<p>Please find my CV attached for your reference. I look forward to any suitable opportunities you may have.</p>" +
+                    "<p>Please find my CV attached for your reference. I look forward to any suitable opportunities you may have.</p>" +
 
-    	    "<p>Thanks & Regards,<br>" +
-    	    "Aniket Kalyankar<br>" +
-    	    "📞 <a href='tel:+918551042986'>+91 8551042986</a></p>";
+                    "<p>Thanks & Regards,<br>" +
+                    "Aniket Kalyankar<br>" +
+                    "📞 <a href='tel:+918551042986'>+91 8551042986</a></p>";
 
     public static String ANCHAL_EMAIL_SUBJECT = "Application for Software Engineer / Full Stack Developer Position | Serving Notice Period | 9104601838";
     public static final String ANCHAL_EMAIL_BODY =
@@ -201,8 +201,44 @@ public class EmailData {
 
 
     public static String GANESH_EMAIL_SUBJECT = "Application for SDET| 5.8 YOE| Serving Notice Period|8975660751";
+    public static String SHAILESH_EMAIL_SUBJECT = "Application for Java Full Stack Developer (Immediate Joiner)";
 
-    public static final String GANESH_EMAIL_BODY =
+	public static final String SHAILESH_EMAIL_BODY =
+			"<p>Hello,<br>" +
+					"Greetings of the day!</p>" +
+
+					"<p>My name is <b>Shailesh Wattamwar</b>, and I have <b>3+ years of experience</b> " +
+					"in the software development domain. I am writing to express my interest in a <b>Java Developer</b> " +
+					"position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+
+					"<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+
+					"<p><b>Skills:</b></p>" +
+					"<ul>" +
+					"<li>✔️ <b>Backend & Frameworks:</b> Core Java, Java 8/17, Spring Boot, Microservices, REST APIs, Hibernate, Spring Batch</li>" +
+					"<li>✔️ <b>Architecture & Processing:</b> System Design, Event-Action Orchestration, Asynchronous Processing, Batch Processing, Metadata-Driven Design, Excel/Document Generation</li>" +
+					"<li>✔️ <b>Security & Performance:</b> API Security, RBAC, SBAC, JVM Heap Analysis, Rate-Limiting Analysis</li>" +
+					"<li>✔️ <b>AI & GenAI:</b> Generative AI, Prompt Engineering, AI Agents</li>" +
+					"<li>✔️ <b>Databases:</b> SQL, PostgreSQL, Oracle SQL, Database Schema Design</li>" +
+					"<li>✔️ <b>Cloud, Quality & DevOps:</b> AWS S3, PCF, SonarQube, PMD, Git, GitHub, Splunk,Unit & Integration Testing</li>" +
+					"</ul>" +
+
+					"<p>I have hands-on experience building scalable backend services, designing RESTful microservices " +
+					"My collaborative approach with cross-functional teams has consistently helped deliver reliable features and faster release cycles.</p>" +
+
+					"<p><b>Notice Period:</b> Immediate Joiner<br>" +
+					"<b>Total Experience:</b> 3+ years<br>" +
+					"<b>Current Location:</b> Pune</p>" +
+
+					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+
+					"<p>Thanks & Regards,<br>" +
+					"Shailesh Wattamwar<br>" +
+					"✉️ <a href='mailto:shaileshnw24@gmail.com'>shaileshnw24@gmail.com</a><br>" +
+					"📞 8956584171</p>";
+
+
+	public static final String GANESH_EMAIL_BODY =
             "<p>Hello,<br>" +
                     "Greetings of the day!</p>" +
 
@@ -221,14 +257,14 @@ public class EmailData {
                     "<li>✔️ <b>CI/CD & Version Control:</b> Jenkins, Git, Bitbucket</li>" +
                     "<li>✔️ <b>Databases:</b> PostgreSQL, SQL</li>" +
                     "<li>✔️ <b>Defect Management & Methodologies:</b> JIRA, Test Planning, Agile Scrum</li>" +
-					"<li>✔️ <b>AI Testing:</b> Validation of AI models using DeepEval</li>" +
-					"</ul>" +
+                    "<li>✔️ <b>AI Testing:</b> Validation of AI models using DeepEval</li>" +
+                    "</ul>" +
 
                     "<p>I have successfully led test planning activities, developed automation frameworks, and implemented test strategies that have improved test coverage and reduced manual effort. " +
                     "My collaborative approach with cross-functional teams has resulted in increased efficiency and faster release cycles.</p>" +
 
                     "<p><b>Notice Period:</b> Serving notice period<br>" +
-					"<p><b>Last working Day :</b> 21 Dec 2026<br>" +
+                    "<p><b>Last working Day :</b> 21 Dec 2026<br>" +
                     "<b>Current CTC:</b> 22 LPA<br>" +
                     "<b>Total Experience:</b> 5.8 years<br>" +
                     "<b>Current Location:</b> Pune</p>" +
@@ -402,154 +438,154 @@ public class EmailData {
 
     ;
 
-	public static String YOGIRAJ_EMAIL_SUBJECT = "Application for Java Developer | Fresher | MCA Graduate | 8187886261";
+    public static String YOGIRAJ_EMAIL_SUBJECT = "Application for Java Developer | Fresher | MCA Graduate | 8187886261";
 
-	public static final String YOGIRAJ_EMAIL_BODY =
-			"<p>Hello,<br>" +
-					"Greetings of the day!</p>" +
+    public static final String YOGIRAJ_EMAIL_BODY =
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
 
-					"<p>My name is <b>Yogiraj Pothu</b>, and I am a <b>fresh MCA graduate</b> " +
-					"with strong knowledge of <b>Java, Spring Boot, and MySQL</b>. " +
-					"I am writing to express my interest in a <b>Java Developer</b> " +
-					"position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+                    "<p>My name is <b>Yogiraj Pothu</b>, and I am a <b>fresh MCA graduate</b> " +
+                    "with strong knowledge of <b>Java, Spring Boot, and MySQL</b>. " +
+                    "I am writing to express my interest in a <b>Java Developer</b> " +
+                    "position at your organization. If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
 
-					"<p><b>Below are my skill sets and details for your reference:</b></p>" +
+                    "<p><b>Below are my skill sets and details for your reference:</b></p>" +
 
-					"<p><b>Skills:</b></p>" +
-					"<ul>" +
-					"<li>✔️ <b>Programming Language:</b> Java (Core Java, OOP, Collections, Exception Handling)</li>" +
-					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, REST APIs, MVC Architecture</li>" +
-					"<li>✔️ <b>Database:</b> MySQL, SQL (Joins, Subqueries, Indexing, Stored Procedures)</li>" +
-					"<li>✔️ <b>Developer Tools & IDEs:</b> Eclipse, IntelliJ IDEA, VS Code, Git</li>" +
-					"<li>✔️ <b>Software Development:</b> SDLC, Agile Methodology, Problem Solving, Debugging</li>" +
-					"</ul>" +
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>Programming Language:</b> Java (Core Java, OOP, Collections, Exception Handling)</li>" +
+                    "<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, REST APIs, MVC Architecture</li>" +
+                    "<li>✔️ <b>Database:</b> MySQL, SQL (Joins, Subqueries, Indexing, Stored Procedures)</li>" +
+                    "<li>✔️ <b>Developer Tools & IDEs:</b> Eclipse, IntelliJ IDEA, VS Code, Git</li>" +
+                    "<li>✔️ <b>Software Development:</b> SDLC, Agile Methodology, Problem Solving, Debugging</li>" +
+                    "</ul>" +
 
-					"<p>I have hands-on experience building a <b>Student Management System</b> using Spring Boot and MySQL, " +
-					"and I have completed a data analytics project for RSVP Movies using advanced SQL. " +
-					"I am a fast learner, self-motivated, and eager to contribute to real-world software development projects.</p>" +
+                    "<p>I have hands-on experience building a <b>Student Management System</b> using Spring Boot and MySQL, " +
+                    "and I have completed a data analytics project for RSVP Movies using advanced SQL. " +
+                    "I am a fast learner, self-motivated, and eager to contribute to real-world software development projects.</p>" +
 
-					"<p><b>Availability:</b> Immediate Joiner<br>" +
-					"<b>Experience:</b> Fresher (MCA, 2025)<br>" +
-					"<b>Current Location:</b> Hyderabad, Telangana</p>" +
+                    "<p><b>Availability:</b> Immediate Joiner<br>" +
+                    "<b>Experience:</b> Fresher (MCA, 2025)<br>" +
+                    "<b>Current Location:</b> Hyderabad, Telangana</p>" +
 
-					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+                    "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
 
-					"<p>Thanks & Regards,<br>" +
-					"Yogiraj Pothu<br>" +
-					"✉️ <a href='mailto:yogirajpothu@gmail.com'>yogirajpothu@gmail.com</a><br>" +
-					"📞 8187886261</p>";
+                    "<p>Thanks & Regards,<br>" +
+                    "Yogiraj Pothu<br>" +
+                    "✉️ <a href='mailto:yogirajpothu@gmail.com'>yogirajpothu@gmail.com</a><br>" +
+                    "📞 8187886261</p>";
 
 
-	public static String SRINUVASRAO_EMAIL_SUBJECT = "Application for Java Developer | 2 YOE | Spring Boot | Microservices | 7995294468";
+    public static String SRINUVASRAO_EMAIL_SUBJECT = "Application for Java Developer | 2 YOE | Spring Boot | Microservices | 7995294468";
 
-	public static final String SRINUVASRAO_EMAIL_BODY =
-			"<p>Hello,<br>" +
-					"Greetings of the day!</p>" +
+    public static final String SRINUVASRAO_EMAIL_BODY =
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
 
-					"<p>My name is <b>Srinuvas</b>, and I have <b>2+ years of experience</b> " +
-					"in backend software development specializing in <b>Java, Spring Boot, and Microservices</b>. " +
-					"I am writing to express my interest in a <b>Java Developer</b> position at your organization " +
-					"and would welcome the opportunity to contribute to your team.</p>" +
+                    "<p>My name is <b>Srinuvas</b>, and I have <b>2+ years of experience</b> " +
+                    "in backend software development specializing in <b>Java, Spring Boot, and Microservices</b>. " +
+                    "I am writing to express my interest in a <b>Java Developer</b> position at your organization " +
+                    "and would welcome the opportunity to contribute to your team.</p>" +
 
-					"<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
 
-					"<p><b>Skills:</b></p>" +
-					"<ul>" +
-					"<li>✔️ <b>Programming Language:</b> Java (Advanced Java, OOP, Collections, Streams, Exception Handling, Multithreading)</li>" +
-					"<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs</li>" +
-					"<li>✔️ <b>Microservices:</b> Microservices Architecture, WebClient, API Gateway, Service Registry</li>" +
-					"<li>✔️ <b>Security:</b> Keycloak (Authentication & Authorization), Spring Security (Basic), JWT</li>" +
-					"<li>✔️ <b>Databases:</b> MySQL, PostgreSQL, SQL</li>" +
-					"<li>✔️ <b>Caching & Containerization:</b> Redis, Docker</li>" +
-					"<li>✔️ <b>DevOps & Tools:</b> Maven, Git, GitHub, CI/CD Pipelines, Postman, IntelliJ IDEA</li>" +
-					"<li>✔️ <b>Testing & Methodologies:</b> JUnit, Mockito, Agile, Scrum, SDLC, Code Review</li>" +
-					"</ul>" +
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>Programming Language:</b> Java (Advanced Java, OOP, Collections, Streams, Exception Handling, Multithreading)</li>" +
+                    "<li>✔️ <b>Frameworks & Technologies:</b> Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs</li>" +
+                    "<li>✔️ <b>Microservices:</b> Microservices Architecture, WebClient, API Gateway, Service Registry</li>" +
+                    "<li>✔️ <b>Security:</b> Keycloak (Authentication & Authorization), Spring Security (Basic), JWT</li>" +
+                    "<li>✔️ <b>Databases:</b> MySQL, PostgreSQL, SQL</li>" +
+                    "<li>✔️ <b>Caching & Containerization:</b> Redis, Docker</li>" +
+                    "<li>✔️ <b>DevOps & Tools:</b> Maven, Git, GitHub, CI/CD Pipelines, Postman, IntelliJ IDEA</li>" +
+                    "<li>✔️ <b>Testing & Methodologies:</b> JUnit, Mockito, Agile, Scrum, SDLC, Code Review</li>" +
+                    "</ul>" +
 
-					"<p>I have hands-on experience building a <b>full-featured HR Application</b>" +
-					"with end-to-end microservices for employee management, recruiter workflows, and payroll processing. " +
-					"I have implemented Redis caching, <b>Dockerized microservices</b>, written <b>JUnit/Mockito unit tests</b>, " +
-					"and consistently delivered features within Agile sprint timelines.</p>" +
+                    "<p>I have hands-on experience building a <b>full-featured HR Application</b>" +
+                    "with end-to-end microservices for employee management, recruiter workflows, and payroll processing. " +
+                    "I have implemented Redis caching, <b>Dockerized microservices</b>, written <b>JUnit/Mockito unit tests</b>, " +
+                    "and consistently delivered features within Agile sprint timelines.</p>" +
 
-					"<p><b>Notice Period:</b> Immediate Joiner<br>" +
-					"<b>Total Experience:</b> 2+ Years<br>" +
-					"<b>Current Location:</b> Hyderabad, Telangana<br>" +
+                    "<p><b>Notice Period:</b> Immediate Joiner<br>" +
+                    "<b>Total Experience:</b> 2+ Years<br>" +
+                    "<b>Current Location:</b> Hyderabad, Telangana<br>" +
 
-					"<p>Please find my CV attached for your reference. I look forward to hearing from you.</p>" +
+                    "<p>Please find my CV attached for your reference. I look forward to hearing from you.</p>" +
 
-					"<p>Thanks & Regards,<br>" +
-					"Srinuvas<br>" +
-					"✉️ <a href='mailto:srinujetti777@gmail.com'>srinujetti777@gmail.com</a><br>" +
-					"📞 7995294468</p>";
-	
-	public static String PRATIKSHA_EMAIL_SUBJECT = "Application for ETL Developer | 3.8 YOE |Immediate Joiner | Informatica PowerCenter |Zoho DataPrep | SQL |7499595379|";
+                    "<p>Thanks & Regards,<br>" +
+                    "Srinuvas<br>" +
+                    "✉️ <a href='mailto:srinujetti777@gmail.com'>srinujetti777@gmail.com</a><br>" +
+                    "📞 7995294468</p>";
+
+    public static String PRATIKSHA_EMAIL_SUBJECT = "Application for ETL Developer | 3.8 YOE |Immediate Joiner | Informatica PowerCenter |Zoho DataPrep | SQL |7499595379|";
     public static final String PRATIKSHA_EMAIL_BODY =
 
-	            "<p>Hello,<br>" +
-	                    "Greetings of the day!</p>" +
-	                    "<p>My name is <b>Pratiksha Ahir</b>, and I have <b>3.8 years of experience</b> " +
-	                    "in ETL development, data integration, data transformation, and data quality management. " +
-	                    "I am writing to express my interest in an <b>ETL Developer</b> position at your organization. " +
-	                    "If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
-	                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
-	                    "<p><b>Skills:</b></p>" +
-	                    "<ul>" +
-	                    "<li>✔️ <b>ETL Tools:</b> Informatica PowerCenter, Zoho DataPrep</li>" +
-	                    "<li>✔️ <b>Databases:</b> Oracle, SQL, PL/SQL, SQL Developer</li>" +
-	                    "<li>✔️ <b>Informatica Transformations:</b> Source Qualifier, Joiner, Router, Filter, Aggregator, Update Strategy</li>" +
-	                    "<li>✔️ <b>Scheduling & Production Support:</b> Control-M, Workflow Monitoring, Job Scheduling, Incident Management</li>" +
-	                    "<li>✔️ <b>Programming & Scripting:</b> Python, UNIX, PuTTY</li>" +
-	                    "<li>✔️ <b>CRM & Reporting:</b> Zoho CRM, Zoho Analytics, Cognos</li>" +
-	                    "<li>✔️ <b>Data Engineering:</b> Data Warehousing, Data Cleansing, Data Validation, Data Quality, Data Transformation, Data Migration</li>" +
-	                    "<li>✔️ <b>Performance & Support:</b> ETL Performance Tuning, Production Support, Root Cause Analysis, ETL Job Troubleshooting</li>" +
-	                    "</ul>" +
-	                    "<p>I have hands-on experience in designing and developing complex ETL mappings using Informatica PowerCenter, " +
-	                    "building automated ETL pipelines using Zoho DataPrep, performing data validation and cleansing, " +
-	                    "working across STAGE, Integration, ODS, Snapshot, and Data Mart layers, and supporting production ETL workflows.</p>" +
-	                    "<p>I have also worked with Python for ETL task automation, log analysis, scripting, and data validation, " +
-	                    "along with SQL and PL/SQL for data extraction, validation, debugging, reporting, and performance tuning.</p>" +
-	                    "<p><b>Total Experience:</b> 3.8 years<br>" +
-	                    "<p><b>Notice Period:</b> Immediate Joiner<br>" +
-	                    "<b>Current Location:</b> Pune</p>" +
-	                    "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
-	                    "<p>Thanks & Regards,<br>" +
-	                    "<b>Pratiksha Ahir</b><br>" +
-	                    "✉️ <a href='mailto:pratikshaahir56@gmail.com'>pratikshaahir56@gmail.com</a><br>" +
-	                    "📞 7499595379</p>";
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
+                    "<p>My name is <b>Pratiksha Ahir</b>, and I have <b>3.8 years of experience</b> " +
+                    "in ETL development, data integration, data transformation, and data quality management. " +
+                    "I am writing to express my interest in an <b>ETL Developer</b> position at your organization. " +
+                    "If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>ETL Tools:</b> Informatica PowerCenter, Zoho DataPrep</li>" +
+                    "<li>✔️ <b>Databases:</b> Oracle, SQL, PL/SQL, SQL Developer</li>" +
+                    "<li>✔️ <b>Informatica Transformations:</b> Source Qualifier, Joiner, Router, Filter, Aggregator, Update Strategy</li>" +
+                    "<li>✔️ <b>Scheduling & Production Support:</b> Control-M, Workflow Monitoring, Job Scheduling, Incident Management</li>" +
+                    "<li>✔️ <b>Programming & Scripting:</b> Python, UNIX, PuTTY</li>" +
+                    "<li>✔️ <b>CRM & Reporting:</b> Zoho CRM, Zoho Analytics, Cognos</li>" +
+                    "<li>✔️ <b>Data Engineering:</b> Data Warehousing, Data Cleansing, Data Validation, Data Quality, Data Transformation, Data Migration</li>" +
+                    "<li>✔️ <b>Performance & Support:</b> ETL Performance Tuning, Production Support, Root Cause Analysis, ETL Job Troubleshooting</li>" +
+                    "</ul>" +
+                    "<p>I have hands-on experience in designing and developing complex ETL mappings using Informatica PowerCenter, " +
+                    "building automated ETL pipelines using Zoho DataPrep, performing data validation and cleansing, " +
+                    "working across STAGE, Integration, ODS, Snapshot, and Data Mart layers, and supporting production ETL workflows.</p>" +
+                    "<p>I have also worked with Python for ETL task automation, log analysis, scripting, and data validation, " +
+                    "along with SQL and PL/SQL for data extraction, validation, debugging, reporting, and performance tuning.</p>" +
+                    "<p><b>Total Experience:</b> 3.8 years<br>" +
+                    "<p><b>Notice Period:</b> Immediate Joiner<br>" +
+                    "<b>Current Location:</b> Pune</p>" +
+                    "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+                    "<p>Thanks & Regards,<br>" +
+                    "<b>Pratiksha Ahir</b><br>" +
+                    "✉️ <a href='mailto:pratikshaahir56@gmail.com'>pratikshaahir56@gmail.com</a><br>" +
+                    "📞 7499595379</p>";
 
-	public static String SUBODH_EMAIL_SUBJECT = "Application for ETL Developer | 3.8 YOE |Immediate Joiner | Informatica PowerCenter |Zoho DataPrep | SQL |7499595379|";
-	public static final String SUBODH_EMAIL_BODY =
+    public static String SUBODH_EMAIL_SUBJECT = "Application for ETL Developer | 3.8 YOE |Immediate Joiner | Informatica PowerCenter |Zoho DataPrep | SQL |7499595379|";
+    public static final String SUBODH_EMAIL_BODY =
 
-			"<p>Hello,<br>" +
-					"Greetings of the day!</p>" +
-					"<p>My name is <b>Pratiksha Ahir</b>, and I have <b>3.8 years of experience</b> " +
-					"in ETL development, data integration, data transformation, and data quality management. " +
-					"I am writing to express my interest in an <b>ETL Developer</b> position at your organization. " +
-					"If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
-					"<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
-					"<p><b>Skills:</b></p>" +
-					"<ul>" +
-					"<li>✔️ <b>ETL Tools:</b> Informatica PowerCenter, Zoho DataPrep</li>" +
-					"<li>✔️ <b>Databases:</b> Oracle, SQL, PL/SQL, SQL Developer</li>" +
-					"<li>✔️ <b>Informatica Transformations:</b> Source Qualifier, Joiner, Router, Filter, Aggregator, Update Strategy</li>" +
-					"<li>✔️ <b>Scheduling & Production Support:</b> Control-M, Workflow Monitoring, Job Scheduling, Incident Management</li>" +
-					"<li>✔️ <b>Programming & Scripting:</b> Python, UNIX, PuTTY</li>" +
-					"<li>✔️ <b>CRM & Reporting:</b> Zoho CRM, Zoho Analytics, Cognos</li>" +
-					"<li>✔️ <b>Data Engineering:</b> Data Warehousing, Data Cleansing, Data Validation, Data Quality, Data Transformation, Data Migration</li>" +
-					"<li>✔️ <b>Performance & Support:</b> ETL Performance Tuning, Production Support, Root Cause Analysis, ETL Job Troubleshooting</li>" +
-					"</ul>" +
-					"<p>I have hands-on experience in designing and developing complex ETL mappings using Informatica PowerCenter, " +
-					"building automated ETL pipelines using Zoho DataPrep, performing data validation and cleansing, " +
-					"working across STAGE, Integration, ODS, Snapshot, and Data Mart layers, and supporting production ETL workflows.</p>" +
-					"<p>I have also worked with Python for ETL task automation, log analysis, scripting, and data validation, " +
-					"along with SQL and PL/SQL for data extraction, validation, debugging, reporting, and performance tuning.</p>" +
-					"<p><b>Total Experience:</b> 3.8 years<br>" +
-					"<p><b>Notice Period:</b> Immediate Joiner<br>" +
-					"<b>Current Location:</b> Pune</p>" +
-					"<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
-					"<p>Thanks & Regards,<br>" +
-					"<b>Pratiksha Ahir</b><br>" +
-					"✉️ <a href='mailto:pratikshaahir56@gmail.com'>pratikshaahir56@gmail.com</a><br>" +
-					"📞 7499595379</p>";
+            "<p>Hello,<br>" +
+                    "Greetings of the day!</p>" +
+                    "<p>My name is <b>Pratiksha Ahir</b>, and I have <b>3.8 years of experience</b> " +
+                    "in ETL development, data integration, data transformation, and data quality management. " +
+                    "I am writing to express my interest in an <b>ETL Developer</b> position at your organization. " +
+                    "If there are any suitable openings, I would be grateful for the opportunity to be considered.</p>" +
+                    "<p><b>Below are my skill sets and professional details for your reference:</b></p>" +
+                    "<p><b>Skills:</b></p>" +
+                    "<ul>" +
+                    "<li>✔️ <b>ETL Tools:</b> Informatica PowerCenter, Zoho DataPrep</li>" +
+                    "<li>✔️ <b>Databases:</b> Oracle, SQL, PL/SQL, SQL Developer</li>" +
+                    "<li>✔️ <b>Informatica Transformations:</b> Source Qualifier, Joiner, Router, Filter, Aggregator, Update Strategy</li>" +
+                    "<li>✔️ <b>Scheduling & Production Support:</b> Control-M, Workflow Monitoring, Job Scheduling, Incident Management</li>" +
+                    "<li>✔️ <b>Programming & Scripting:</b> Python, UNIX, PuTTY</li>" +
+                    "<li>✔️ <b>CRM & Reporting:</b> Zoho CRM, Zoho Analytics, Cognos</li>" +
+                    "<li>✔️ <b>Data Engineering:</b> Data Warehousing, Data Cleansing, Data Validation, Data Quality, Data Transformation, Data Migration</li>" +
+                    "<li>✔️ <b>Performance & Support:</b> ETL Performance Tuning, Production Support, Root Cause Analysis, ETL Job Troubleshooting</li>" +
+                    "</ul>" +
+                    "<p>I have hands-on experience in designing and developing complex ETL mappings using Informatica PowerCenter, " +
+                    "building automated ETL pipelines using Zoho DataPrep, performing data validation and cleansing, " +
+                    "working across STAGE, Integration, ODS, Snapshot, and Data Mart layers, and supporting production ETL workflows.</p>" +
+                    "<p>I have also worked with Python for ETL task automation, log analysis, scripting, and data validation, " +
+                    "along with SQL and PL/SQL for data extraction, validation, debugging, reporting, and performance tuning.</p>" +
+                    "<p><b>Total Experience:</b> 3.8 years<br>" +
+                    "<p><b>Notice Period:</b> Immediate Joiner<br>" +
+                    "<b>Current Location:</b> Pune</p>" +
+                    "<p>Please find my CV attached for your reference. I look forward to any opportunities you may have.</p>" +
+                    "<p>Thanks & Regards,<br>" +
+                    "<b>Pratiksha Ahir</b><br>" +
+                    "✉️ <a href='mailto:pratikshaahir56@gmail.com'>pratikshaahir56@gmail.com</a><br>" +
+                    "📞 7499595379</p>";
 }
 
 

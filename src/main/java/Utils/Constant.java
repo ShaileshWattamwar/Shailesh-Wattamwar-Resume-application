@@ -13,7 +13,7 @@ public class Constant {
     public static String PRIYA_RESUME_PATH = RESUME_FOLDER_PATH + File.separator + "Priya_Yadav_Full_Stack_Developer.pdf";
     public static String ANIKET_RESUME_PATH = RESUME_FOLDER_PATH + File.separator + "Aniket_Kalyankar_QA_Engineer.pdf";
     public static String ANCHAL_RESUME_PATH = RESUME_FOLDER_PATH + File.separator + "Anchal_Singh_Full_StackDeveloper.pdf";
-    public static String GANESH_RESUME_PATH = RESUME_FOLDER_PATH + File.separator + "Ganesh_k_AI_SDET.pdf";
+    public static String SHAILESH_RESUME_PATH = RESUME_FOLDER_PATH + File.separator + "Shailesh Wattamwar - Software Engineer II Resume.pdf";
     public static String TRUPTI_RESUME_PATH = RESUME_FOLDER_PATH + File.separator + "TRUPTI_AHIR_5+YOE_SDET_Engineer.pdf";
     public static String NIKHIL_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Nikhil Mali_Java_Developer.pdf";
     public static String KRISHNA_RESUME_PATH = RESUME_FOLDER_PATH + File.separator +"Krishna_Indrale_QA_Engineer_CV_2026.pdf";
